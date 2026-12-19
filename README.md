@@ -1,2 +1,2 @@
-# qure-revision-Parts1-4-
-Qureo Revision (Cahpters 1 : 14) 
+# qure-revision-Parts1-4
+Qureo Revision (Chapters 1 : 14) 
